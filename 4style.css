@@ -1,0 +1,135 @@
+/* CSS Variables */
+:root {
+  --main-color: #ff5733;
+  --secondary-color: #222222;
+  --accent-color: #f0f0f0;
+  --bg-color: #f8f8f8;
+  --font-main: 'Arial', sans-serif;
+}
+
+/* Element selector */
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  margin: 0;
+  padding: 0;
+}
+
+/* ID selector */
+#main-header {
+  background-color: var(--main-color);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+
+/* Class selector */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 5px;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-links a:hover, .nav-links a.active {
+  color: #f0f0f0;
+  background-color: #222222;
+  border-radius: 5px;
+}
+
+/* Grouping selectors */
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+/* Descendant selector */
+nav a {
+  float: left;
+}
+
+/* Flexbox for nav */
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: var(--secondary-color);
+  padding: 10px 0;
+}
+
+/* Dropdown menu */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: var(--secondary-color);
+  min-width: 160px;
+  z-index: 1;
+  flex-direction: column;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background-color: var(--main-color);
+}
+
+.dropdown:hover .dropdown-content {
+  display: flex;
+}
+
+/* Figure styling */
+figure {
+  margin: 20px;
+  float: left; /* float used */
+  width: 30%;
+}
+
+/* Image hover effect */
+img:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* Footer */
+footer {
+  background-color: var(--secondary-color);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  clear: both;
+}
+
+/* Button hover */
+button:hover {
+  background-color: var(--main-color);
+  color: white;
+  cursor: pointer;
+}
+
+/* Form styling */
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Flexbox for main content columns */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
